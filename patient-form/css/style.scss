@@ -1,0 +1,259 @@
+//colours
+$coreBlue: #035EB8;
+$slightlyDark: #004B93;
+$btngreen: #027F3A;
+$bg-color: #F0F4F5;
+
+//mixins
+@mixin greenbtn{
+        align-self: flex-end;
+        background-color: $btngreen;
+        color: white;
+        padding: .7em 1.5em;
+        border-radius: 10px;
+        filter: drop-shadow(2px 2px #016d32);
+        float: right;
+        &:hover{
+            background-color: #016d32;
+            filter: none;
+        }
+}
+
+/*-------------------------------------------------STYLLING-----------------------------------------------*/
+
+//overall styling
+*{
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+p, a{
+    font-size: 18px;
+}
+body{
+    background-color: $bg-color;
+}
+
+//navigation
+.logo-header{
+    background-color: $coreBlue;
+    height: 5em;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 2.5em;
+    
+    div{
+        width: 40%;
+        .searchbar{
+            input[type=text]{
+                width: 75%;
+                height: 3em;
+            }
+            button{
+                aspect-ratio: 1/1;
+            }
+        }
+    }
+    .account-btn{
+        color: white;
+        padding: 1em 1.5em;
+        background-color: $slightlyDark;
+        margin-right: 1em;
+        &:hover{
+            text-decoration: none;
+        }
+    }
+    img{
+        width: 7em;
+        margin-left: 1em;
+    }
+}
+
+
+.navbar{
+    background-color: $coreBlue;
+    height: 3em;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    ul{
+        list-style-type: none;
+        display: flex;
+        justify-content: center;
+        gap: 1em;
+        a{
+            color: white;
+            &:hover{
+                text-decoration: none;
+            }
+        }
+    }
+}
+
+
+//form styling page one
+.backbtn{
+    margin: 1em 0 0 5em;
+    a{
+        color: $coreBlue;
+        &:hover{
+            text-decoration: none;
+            color: $slightlyDark;
+        }
+    }
+}
+
+.formPageOne{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 2em 10vw;
+
+    form{
+        width: 50%;
+
+        legend{
+            font: 48px bold;
+        }
+        div{
+            margin: 1em;
+            font-size: 18px;
+        }
+        a{
+            @include greenbtn;
+        }
+    }
+}
+
+//form styling page two
+.info-form{
+    margin: 2em auto;
+    width: 60%;
+
+    form{
+        display: flex;
+        flex-direction: column;
+
+        input[type=text], input[type=tel], input[type=email], input[type=number], textarea{
+            width: 100%;
+            padding: .6em;
+            margin-bottom: 0.5em;
+            border: 1px solid rgb(170, 170, 170);
+        }
+        label{
+            margin-top: 1.5em;
+        }
+        .birthday{
+            border: none;
+            padding: 0;
+            background-color: $bg-color;
+            div{
+                display: flex;
+                input[type=number]{
+                    width: 5em;
+                }
+            }
+        }
+        fieldset{
+            margin-top: 1.5em;
+            background-color: white;
+            .painChoices{
+                display: flex;
+                gap: 1em;
+                padding: .5em 0;
+                div{
+                    display: flex;
+                    flex-direction: column;
+                    label{
+                        margin: 5px;
+                    }
+                }
+            }
+        }
+        a{
+            @include greenbtn;
+        }
+    }
+}
+
+//medical history choice-form page three
+.medical-form{
+    margin: 2em auto;
+    width: 60%;
+
+    p{
+        padding: 1em 0;
+    }
+    form{
+        display: flex;
+        flex-direction: column;
+        fieldset{
+            margin-bottom: 1em;
+        }
+        .tickSickness{
+            padding: 1em;
+            legend{
+                font-weight: bold;
+                font-size: 20px;
+            }
+            div{
+                padding: .3em;
+            }
+        }
+        .medications{
+            legend{
+                font-weight: bold;
+                font-size: 20px;
+            }
+            .meds-div{
+                display: flex;
+                flex-direction: column;
+                margin-bottom: 1.3em;
+                gap: .3em;
+                legend{
+                    font-weight: normal;
+                    font-size: 18px;
+                }
+            }
+        }
+        .allergies{
+            display: flex;
+            flex-direction: column;
+            gap: .5em;
+            legend{
+                font-weight: bold;
+                font-size: 20px;
+            }
+            .allergies-div{
+                legend{
+                    font-weight: normal;
+                    font-size: 18px;
+                }
+                div{
+                    margin-top: .3em;
+                }
+            }
+        }
+        .health-div{
+            display: flex;
+            flex-direction: column;
+            legend{
+                margin-top: 1em;
+            }
+            div{
+                margin: .3em 0;
+            }
+            .if-yes{
+                margin-top: .5em;
+            }
+            textarea{
+                margin: .7em 0 1.2em 0;
+            }
+        }
+        a{
+            @include greenbtn;
+        }
+    }
+}

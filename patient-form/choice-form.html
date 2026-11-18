@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A&E Wait list</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://kit.fontawesome.com/4787528f68.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <header class="logo-header">
+        <img src="../img/NHS 10mm - RGB Blue on white.jpg" alt="NHS logo"><a href="index.html"></a></img>
+        <div>
+            <form class="searchbar">
+                <input type="text" placeholder="Search..">
+                <button type="submit"><i class="fa fa-search"></i>
+            </form>
+        </div>
+        <a class="account-btn" href="#">My Account</a>
+    </header>
+    <header>
+        <nav class="navbar">
+            <ul>
+                <li><a href="#">Health A to Z</a></li>
+                <li><a href="#">NHS Service</a></li>
+                <li><a href="#">Healthy Living</a></li>
+                <li><a href="#">Mental Health</a></li>
+                <li><a href="#">Care and Support</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="backbtn">
+            <i class="fa-solid fa-angle-left"></i>
+            <a href="form.html">Back</a>
+        </section>
+        <section class="medical-form">
+            <h1>Medical History</h1>
+            <p>Tick all that apply</p>
+            <form>
+                <fieldset class="tickSickness">
+                    <legend>Have you, within the past 6 months, experienced issues with any of the following</legend>
+                    <div>
+                        <input id="heart" type="checkbox" name="sickness">
+                        <label for="heart">Heart problems (angina, stroke etc)</label>
+                    </div>
+                    <div>
+                        <input id="chest" type="checkbox" name="sickness">
+                        <label for="chest">Chest conditions (asthma, bronchitis etc)</label>
+                    </div>
+                    <div>
+                        <input id="neuro" type="checkbox" name="sickness">
+                        <label for="neuro">Neurological disorders (epilepsy etc)</label>
+                    </div>
+                    <div>
+                        <input id="endo" type="checkbox" name="sickness">
+                        <label for="endo">Endocrine and metabolic conditions (diabetes etc)</label>
+                    </div>
+                    <div>
+                        <input id="organ" type="checkbox" name="sickness">
+                        <label for="organ">Organ disease (liver disease, kidney etc)</label>
+                    </div>
+                    <div>
+                        <input id="skeletal" type="checkbox" name="sickness">
+                        <label for="skeletal">Bone or joint conditions (arthritis, osteoporosis, implants etc)</label>
+                    </div>
+                    <div>
+                        <input id="mental" type="checkbox" name="sickness">
+                        <label for="mental">Mental health conditions (depression, bipolar disorder, dementia etc)</label>
+                    </div>
+                    <div>
+                        <input id="infect" type="checkbox" name="sickness">
+                        <label for="infect">Infectious diseases (Hepatitis B, Hepatitis C, HIV etc)</label>
+                    </div>
+                </fieldset>
+
+                <fieldset class="medications">
+                    <legend>Medications</legend>
+
+                    <div class="meds-div">
+                        <legend>Are you taking any prescribed medicines?</legend>
+                        <div>
+                            <input id="prescribed-meds" type="radio" name="meds">
+                            <label for="prescribed-meds">Yes</label>
+                        </div>
+
+                        <div>
+                            <input id="prescribed-meds" type="radio" name="meds">
+                            <label for="prescribed-meds">No</label>
+                        </div>
+                        <label for="additional">If yes, which?</label>
+                        <textarea id="additional" cols="40" rows="2"></textarea>
+                    </div>
+
+                    <div class="meds-div">
+                        <legend>Are you taking any self-prescribed medicines?</legend>
+                        <div>
+                            <input id="self-prescribed-meds" type="radio" name="meds">
+                            <label for="self-prescribed-meds">Yes</label>
+                        </div>
+
+                        <div>
+                            <input id="self-prescribed-meds" type="radio" name="meds">
+                            <label for="self-prescribed-meds">No</label>
+                        </div>
+                        <label for="additional">If yes, which?</label>
+                        <textarea id="additional" cols="40" rows="2"></textarea>
+                    </div>
+
+                    <div class="meds-div">
+                        <legend>Are you using any type of bloodthinning medication (warfarin etc)?</legend>
+                        <div>
+                            <input id="bloodthin-meds" type="radio" name="meds">
+                            <label for="bloodthin-meds">Yes</label>
+                        </div>
+
+                        <div>
+                            <input id="bloodthin-meds" type="radio" name="meds">
+                            <label for="bloodthin-meds">No</label>
+                        </div>
+                        <label for="additional">If yes, which?</label>
+                        <textarea id="additional" cols="40" rows="2"></textarea>
+                    </div>
+                </fieldset>
+
+                <fieldset class="allergies">
+                    <legend>Allergies & Reactions</legend>
+
+                    <label for="allergies">Do you have any known allergies?</label>
+                    <textarea id="allergies" cols="40" rows="2">Peanuts, latex etc</textarea>
+
+                    <div class="allergies-div">
+                        <legend>Do you have any reactions to local or general anesthetics?</legend>
+                        <div>
+                            <input id="anesthetics" type="radio" name="anesthetics">
+                            <label for="anesthetics">Local</label>
+                        </div>
+
+                        <div>
+                            <input id="anesthetics" type="radio" name="anesthetics">
+                            <label for="anesthetics">General</label>
+                        </div>
+                        
+                        <div>
+                            <input id="anesthetics" type="radio" name="anesthetics">
+                            <label for="anesthetics">Neither</label>
+                        </div>
+
+                        <div>
+                            <input id="anesthetics" type="radio" name="anesthetics">
+                            <label for="anesthetics">Both</label>
+                        </div>
+                    </div>
+                </fieldset>
+
+                <div class="health-div">
+                    <legend>Do you smoke?</legend>
+                    <div>
+                        <input id="smoke" type="radio" name="smoke">
+                        <label for="smoke">Yes</label>
+                    </div>
+
+                    <div>
+                        <input id="smoke" type="radio" name="smoke">
+                        <label for="smoke">No</label>
+                    </div>
+                        
+                    <div>
+                        <input id="smoke" type="radio" name="smoke">
+                        <label for="smoke">Occasionally</label>
+                    </div>
+                </div>
+
+                <div class="health-div">
+                    <legend>Does your family have any significant medical history (e.g., heart disease under 60, diabetes, cancer)?</legend>
+                    <div>
+                        <input id="fam-history" type="radio" name="fam-history">
+                        <label for="fam-history">Yes</label>
+                    </div>
+
+                    <div>
+                        <input id="fam-history" type="radio" name="fam-history">
+                        <label for="fam-history">No</label>
+                    </div>
+                    <label class="if-yes" for="additional">If yes, which?</label>
+                    <textarea id="additional" cols="40" rows="2"></textarea>
+                </div>
+
+                <a href="#">Continue</a>
+            </form>
+        </section>
+    </main>
+</body>
+</html>

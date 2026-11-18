@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A&E Wait list</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://kit.fontawesome.com/4787528f68.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <header class="logo-header">
+        <img src="../img/NHS 10mm - RGB Blue on white.jpg" alt="NHS logo"><a href="index.html"></a></img>
+        <div>
+            <form class="searchbar">
+                <input type="text" placeholder="Search..">
+                <button type="submit"><i class="fa fa-search"></i>
+            </form>
+        </div>
+        <a class="account-btn" href="#">My Account</a>
+    </header>
+    <header>
+        <nav class="navbar">
+            <ul>
+                <li><a href="#">Health A to Z</a></li>
+                <li><a href="#">NHS Service</a></li>
+                <li><a href="#">Healthy Living</a></li>
+                <li><a href="#">Mental Health</a></li>
+                <li><a href="#">Care and Support</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="backbtn">
+            <i class="fa-solid fa-angle-left"></i>
+            <a href="index.html">Back</a>
+        </section>
+        <section class="info-form">
+            <h1>Personal Information</h1>
+            <form>
+                <label for="name">Your full name, both first and last</label>
+                <input id="name" type="text" placeholder="Jane Doe" required autocomplete="name">
+
+                <fieldset class="birthday">
+                    <label for="birthday">Date of birth</label>
+                    <div>
+                        <input id="birthday" type="number" placeholder="dd" required autocomplete="bday-day">
+                        <input id="birthday" type="number" placeholder="mm" required autocomplete="bday-month">
+                        <input id="birthday" type="number" placeholder="yyyy" required autocomplete="bday-year">
+                    </div>
+                </fieldset>
+
+                <label for="telephone">Phone number</label>
+                <input id="telephone" type="tel" placeholder="07700 900000" autocomplete="tel">
+
+                <label for="mail">E-mail</label>
+                <input id="mail" type="email" placeholder="janedoe@gmail.com" autocomplete="email">
+
+                <label for="ssn">Social security number</label>
+                <input id="ssn" type="number" placeholder="QQ 123456 B" required autocomplete="ssn">
+
+                <label for="reason">What is the cause of your visit?</label>
+                <textarea id="reason" cols="40" rows="10">Write everything that applies...</textarea>
+
+                <fieldset>
+                    <legend>On a scale of 1-10, how would you rate your pain? 1 being lowest, 10 being highest</legend>
+                    <div class="painChoices">
+                        <div>
+                            <input id="painOne" type="radio" name="painRate">
+                            <label class="painShow" for="painOne">1</label>
+                        </div>
+                        <div>
+                            <input id="painTwo" type="radio" name="painRate">
+                            <label for="painTwo">2</label>
+                        </div>
+                        <div>
+                            <input id="painThree" type="radio" name="painRate">
+                            <label for="painThree">3</label>
+                        </div>
+                        <div>
+                            <input id="painFour" type="radio" name="painRate">
+                            <label for="painFour">4</label>
+                        </div>
+                        <div>
+                            <input id="painFive" type="radio" name="painRate">
+                            <label for="painFive">5</label>
+                        </div>
+                        <div>
+                            <input id="painSix" type="radio" name="painRate">
+                            <label for="painSix">6</label>
+                        </div>
+                        <div>
+                            <input id="painSeven" type="radio" name="painRate">
+                            <label for="painSeven">7</label>
+                        </div>
+                        <div>
+                            <input id="painEight" type="radio" name="painRate">
+                            <label for="painEight">8</label>
+                        </div>
+                        <div>
+                            <input id="painNine" type="radio" name="painRate">
+                            <label for="painNine">9</label>
+                        </div>
+                        <div>
+                            <input id="painTen" type="radio" name="painRate">
+                            <label class="painShow" for="painTen">10</label>
+                        </div>
+                    </div>
+                </fieldset>
+
+                <label for="relation">What is your relation to the patient?</label>
+                <input id="relation" type="text" placeholder="Parent, carer etc" required autocomplete="relation">
+
+                <label for="additional">Please provide any additional details about the level of support required.</label>
+                <textarea id="additional" cols="40" rows="10">Hard of hearing, walking difficulties, non-verbal etc</textarea>
+
+                <a href="choice-form.html">Continue</a>
+            </form>
+        </section>
+    </main>
+</body>
+</html>
