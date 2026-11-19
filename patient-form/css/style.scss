@@ -257,3 +257,25 @@ body{
         }
     }
 }
+
+//Checkpoint
+.checkpoint{
+    height: 80vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1em;
+    p{
+        width: 50%;
+    }
+    a{
+        background-color: $coreBlue;
+        color: white;
+        padding: 1.3em 2.5em;
+        &:hover{
+            background-color: $slightlyDark;
+            text-decoration: none;
+        }
+    }
+}

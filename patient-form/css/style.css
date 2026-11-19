@@ -247,4 +247,25 @@ body {
 .medical-form form a:hover {
   background-color: #016d32;
   filter: none;
+}
+
+.checkpoint {
+  height: 80vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1em;
+}
+.checkpoint p {
+  width: 50%;
+}
+.checkpoint a {
+  background-color: #035EB8;
+  color: white;
+  padding: 1.3em 2.5em;
+}
+.checkpoint a:hover {
+  background-color: #004B93;
+  text-decoration: none;
 }/*# sourceMappingURL=style.css.map */
