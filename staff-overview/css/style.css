@@ -114,10 +114,58 @@ h2{
 .patient{
   display: flex;
   justify-content: space-between;
+  align-items: center;
   background-color: #D9D9D9;
   border: black 1px solid;
   padding: .2em;
 }
 .patient span{
   color: red;
+}
+.patient a{
+  color: #035EB8;
+  background-color: white;
+  padding: 5px;
+}
+.patient a:hover{
+  color: #004B93;
+}
+
+/*------------------------------------medical record--------------------------------------*/
+.medical-record{
+  padding: 1em;
+  display: flex;
+  justify-content: space-between;
+  gap: 1em;
+}
+.medical-scroll{
+  width: 35vw;
+  height: 80vh;
+  overflow-y: scroll;
+  border: black 1px solid;
+  padding: 1em;
+}
+.personal-info{
+  display: flex;
+  flex-direction: column;
+}
+.group{
+  display: flex;
+  justify-content: space-between;
+}
+.personal{
+  padding: .3em;
+}
+.medical-sec{
+  margin-bottom: 2em;
+}
+
+.visit-reason{
+  width: 50%;
+}
+.urgent-p{
+  color: red;
+  font-weight: bolder;
+  font-size: 24px;
+  padding: .3em;
 }
