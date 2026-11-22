@@ -1,73 +1,123 @@
-/*
-colours
-blue: #035EB8;
-dark blue: #004B93;
+/*colors
+blue: #035EB8
+bg-color: #F0F4F5
+dark blue: #004B93
 */
 
-*{
-    margin: 0;
-    box-sizing: border-box;
-    font-family: Arial, Helvetica, sans-serif;
+* {
+  margin: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
 }
-body{
-    background-color: #F0F4F5;
+
+body {
+  background-color: #F0F4F5;
 }
-h1{
-    color: white;
+h1 {
+  color: white;
 }
+
 /*navigation*/
-header{
-    background-color: #035EB8;
-    height: 5em;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 2.5em;
+header {
+  background-color: #035EB8;
+  height: 5em;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2.5em;
 }
-nav ul{
-    display: flex;
+nav ul {
+  display: flex;
 }
-nav li{
-    display: inline-block;
-    padding: 1em;
+nav 
+
+li {
+  display: inline-block;
+  padding: 1em;
 }
-nav a{
-    color: white;
-    padding: 1em 1.5em;
-    background-color: #004B93;
+nav a {
+  color: white;
+  padding: 1em 1.5em;
+  background-color: #004B93;
 }
-nav a:hover{
-    text-decoration: none;
+
+nav a:hover {
+  text-decoration: none;
 }
-header img{
-    width: 7em;
+
+header img {
+  width: 7em;
 }
 
 /*catefories*/
-.frontCategories{
-    height: 70vh;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    flex-wrap: wrap;
-}
-.frontCategories div{
-    width: 25vw;
-    height: 8em;
-    margin: 2em;
-    background-color: #035EB8;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
-.frontCategories a{
-    color: white;
-    font-size: 28px;
-}
-.frontCategories div:hover{
-    background-color: #004B93;
+.frontCategories {
+  height: 70vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
 }
 
-.completedNotice{
-    text-align: center;
+.frontCategories div {
+  width: 25vw;
+  height: 8em;
+  margin: 2em;
+  background-color: #035EB8;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.frontCategories a {
+  color: white;
+  font-size: 28px;
+}
+
+.frontCategories div:hover {
+  background-color: #004B93;
+}
+
+.completedNotice {
+  text-align: center;
+}
+
+/*----------------------------------------all patients---------------------------------------*/
+h2{
+  padding: 1em;
+}
+.scroll-nav{
+  display: flex;
+  align-items: center;
+  gap: 5em;
+}
+
+.back-btn{
+  margin: 1em 0 0 5em;
+}
+.back-btn a{
+  color: #035EB8;
+}
+.back-btn a:hover{
+  text-decoration: none;
+  color: #004B93;
+}
+
+/*slider*/
+.slider{
+  padding: 1em;
+  width: 90%;
+}
+.scroll{
+  height: 65vh;
+  overflow-y: scroll;
+}
+.patient{
+  display: flex;
+  justify-content: space-between;
+  background-color: #D9D9D9;
+  border: black 1px solid;
+  padding: .2em;
+}
+.patient span{
+  color: red;
 }
